@@ -168,7 +168,7 @@
       "2026-10-15": 1440,
       "2026-10-14": 1440,
       "2026-10-13": 121,
-      "2026-12-17": 330,
+      "2026-12-17": 380,
       "2026-12-16": 1440,
       "2026-12-15": 1440,
       "2026-12-14": 1440,
@@ -227,17 +227,17 @@
     "url": "https://www.ejuicedb.com",
     "icon": "https://icons.duckduckgo.com/ip3/www.ejuicedb.com.ico",
     "slug": "e-juice-db",
-    "status": "up",
+    "status": "down",
     "uptime": "99.65%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.98%",
     "uptimeWeek": "95.58%",
     "uptimeMonth": "91.21%",
     "uptimeYear": "98.37%",
-    "time": 344,
-    "timeDay": 168,
-    "timeWeek": 205,
-    "timeMonth": 157,
-    "timeYear": 316,
+    "time": 343,
+    "timeDay": 124,
+    "timeWeek": 188,
+    "timeMonth": 154,
+    "timeYear": 315,
     "dailyMinutesDown": {
       "2026-02-26": 21,
       "2026-02-27": 17,
@@ -275,7 +275,8 @@
       "2026-12-05": 600,
       "2026-12-06": 212,
       "2026-12-07": 110,
-      "2026-12-11": 445
+      "2026-12-11": 445,
+      "2026-12-17": 0
     }
   },
   {
