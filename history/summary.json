@@ -25,7 +25,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.hemmfy.com.ico",
     "slug": "hemmfy",
     "status": "down",
-    "uptime": "87.37%",
+    "uptime": "87.36%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -164,7 +164,7 @@
       "2026-10-15": 1440,
       "2026-10-14": 1440,
       "2026-10-13": 121,
-      "2026-12-21": 303,
+      "2026-12-21": 588,
       "2026-12-20": 1440,
       "2026-12-19": 1440,
       "2026-12-18": 1440,
@@ -227,15 +227,15 @@
     "url": "https://www.ejuicedb.com",
     "icon": "https://icons.duckduckgo.com/ip3/www.ejuicedb.com.ico",
     "slug": "e-juice-db",
-    "status": "up",
+    "status": "down",
     "uptime": "99.58%",
-    "uptimeDay": "62.13%",
+    "uptimeDay": "73.19%",
     "uptimeWeek": "83.38%",
-    "uptimeMonth": "90.01%",
+    "uptimeMonth": "90.55%",
     "uptimeYear": "98.05%",
-    "time": 326,
+    "time": 324,
     "timeDay": 119,
-    "timeWeek": 154,
+    "timeWeek": 148,
     "timeMonth": 140,
     "timeYear": 307,
     "dailyMinutesDown": {
@@ -279,7 +279,8 @@
       "2026-12-17": 522,
       "2026-12-18": 427,
       "2026-12-19": 181,
-      "2026-12-20": 545
+      "2026-12-20": 545,
+      "2026-12-21": 0
     }
   },
   {
